@@ -1338,7 +1338,7 @@ function buildCalendar(year, month) {
     var badges = '';
     if (s > 0) badges += '<span class="cal-b start">시작 ' + s + '</span>';
     if (e > 0) badges += '<span class="cal-b end">종료 ' + e + '</span>';
-    cells += '<div class="' + cls + '" onclick="selectCalDate('' + ds + '')">'
+    cells += '<div class="' + cls + '" data-date="' + ds + '" onclick="selectCalDate(this.dataset.date)">'
       + '<div class="' + dnCls + '">' + d + '</div>'
       + (badges ? '<div class="cal-badges">' + badges + '</div>' : '')
       + '</div>';

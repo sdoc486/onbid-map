@@ -1306,7 +1306,7 @@ function toggleSidebarTab(tab) {
   var fa = document.getElementById('filter-area');
   var cp = document.getElementById('cal-panel');
   if (fa) fa.style.display = tab === 'filter' ? '' : 'none';
-  if (cp) cp.style.display = tab === 'cal'    ? '' : 'none';
+  if (cp) cp.style.display = tab === 'cal'    ? 'block' : 'none';
 }
 
 function buildCalendar(year, month) {
